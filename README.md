@@ -1,7 +1,12 @@
 # One Day, One Image — 27 November 2026
 
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/mmblll/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/mmblll/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
 Entry for the make.fun bounty **news-image-20261127**: sum up the world news
-of 27 November 2026 in one image.
+of 27 November 2026 in one image. Bounty page:
+https://make.fun/bounty/news-image-20261127
 
 The image is a single graphic-novel panel: a tanker ablaze in the Strait of
 Hormuz after striking a naval mine — the day's biggest story, reported by the
